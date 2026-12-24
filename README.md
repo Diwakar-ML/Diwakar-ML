@@ -208,7 +208,7 @@
 <div align="center">
 
 <a href="https://github.com/ryo-ma/github-profile-trophy">
-  <img src="https://github-profile-trophy.vercel.app/?username=Diwakar-ML&amp;theme=darkhub&amp;no-frame=false&amp;no-bg=false&amp;margin-w=6&amp;margin-h=6&amp;row=1&amp;column=7" width="100%" alt="Trophies"/>
+  <img src="https://trophy.ryglcloud.net/?username=Diwakar-ML&amp;theme=darkhub&amp;no-frame=false&amp;no-bg=false&amp;margin-w=6&amp;margin-h=6&amp;row=1&amp;column=7" width="100%" alt="Trophies"/>
 </a>
 
 </div>
