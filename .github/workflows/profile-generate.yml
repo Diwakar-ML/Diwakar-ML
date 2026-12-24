@@ -33,7 +33,7 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         with:
-          USERNAME: stfu-diwakar
+          USERNAME: Diwakar-ML
           THEME: tokyonight
 
       - name: Commit and Push Card SVGs
@@ -60,7 +60,7 @@ jobs:
       - name: Generate Snake SVG
         uses: Platane/snk/svg-only@v3
         with:
-          github_user_name: stfu-diwakar
+          github_user_name: Diwakar-ML
           outputs: |
             dist/github-snake.svg
             dist/github-snake-dark.svg?palette=github-dark
